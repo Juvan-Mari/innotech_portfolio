@@ -1,0 +1,64 @@
+
+body {
+    padding-top: 76px; 
+}
+
+
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), #f8f9fa;
+    background-size: cover;
+    padding: 7rem 0;
+    color: white;
+    text-align: center;
+    margin-top: -76px; 
+}
+
+
+.service-card {
+    transition: transform 0.3s;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+.portfolio-item {
+    overflow: hidden;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.portfolio-img {
+    transition: transform 0.5s;
+}
+
+.portfolio-item:hover .portfolio-img {
+    transform: scale(1.05);
+}
+
+
+.needs-validation .form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+
+footer {
+    background-color: #f8f9fa;
+    padding: 2rem 0;
+}
+
+
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 5rem 0;
+    }
+    
+    .display-4 {
+        font-size: 2.5rem;
+    }
+}
